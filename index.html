@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budaya Lokal Kediri</title>
+    <style>
+        /* GLOBAL STYLES */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f6f4ef;
+        }
+        h1, h2, h3 {
+            margin: 0 0 15px 0;
+        }
+        .slide {
+            padding: 40px;
+            border-radius: 20px;
+            color: #003b57;
+        }
+
+        /* SLIDE 1 - KELOMPOK */
+        #slide1 {
+            background: linear-gradient(135deg, #7cc6ff, #c9f3ff);
+            font-family: Arial, sans-serif;
+        }
+        #slide1 h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #004f6e;
+        }
+        #slide1 p {
+            max-width: 750px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            color: #00425c;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+        #slide1 ul {
+            list-style: none;
+            padding: 0;
+            max-width: 500px;
+            margin: 0 auto;
+            font-size: 18px;
+            color: #003d55;
+        }
+        #slide1 li {
+            margin-bottom: 12px;
+            background: #ffffffbb;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+        #slide1 button {
+            padding: 12px 28px;
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+        #slide1 button:hover {
+            background-color: #0096c7;
+        }
+        #slide1 img {
+            width: 480px;
+            border-radius: 18px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        }
+
+        /* HEADER */
+        header {
+            background: #7c4d26;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background: #a67c52;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* HERO IMAGE */
+        .hero {
+            background: url('https://www.rumah123.com/seo-cms/assets/Simpang_Lima_Gumul_3ede32aa43/Simpang_Lima_Gumul_3ede32aa43.jpg') center/cover no-repeat;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px black;
+            font-size: 32px;
+        }
+
+        /* SECTION CARD */
+        section {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-top: 15px;
+        }
+
+        /* GOOGLE MAP */
+        iframe {
+            border: 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-top: 15px;
+        }
+
+        /* TOURISM CARDS FLEX */
+        .card-flex {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card-flex img {
+            max-width: 500px;
+        }
+
+        /* GOOGLE RATING */
+        .google-rating {
+            margin-top: 5px;
+            font-size: 16px;
+        }
+
+        .google-rating span {
+            margin-right: 5px;
+        }
+
+        /* BACKGROUND KELOMPOK */
+        .bg-kelompok {
+            margin-top: 30px;
+            height: 400px;
+            background: url('ft kl 2') center/cover no-repeat;
+            position: relative;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+        }
+        .bg-kelompok .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.45);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 2px 2px 5px black;
+            border-radius: 10px;
+        }
+        .bg-kelompok h2 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .bg-kelompok p {
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #7c4d26;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 1 - KELOMPOK -->
+    <div id="slide1" class="slide">
+        <h1>KELOMPOK ALANG</h1>
+        <div style="display:flex; justify-content:center; margin-bottom:20px;">
+            <img src="foto kelompok.jpg.jpg" alt="Foto Kelompok">
+        </div>
+        <p>
+            Kelompok Alang adalah tim kreatif yang bekerja bersama dalam Proyek Budaya Kediri. 
+            Kami berfokus pada riset budaya, pembuatan konten, dokumentasi, dan desain agar menghasilkan 
+            karya yang informatif serta menarik.
+        </p>
+        <h3 style="text-align:center; margin-bottom:20px; color:#003c52;">ANGGOTA KELOMPOK</h3>
+        <ul>
+            <li>1. Ahmad Davinza Meilano</li>
+            <li>2. Bernadinus Calvin</li>
+            <li>3. Naufal Fadillah</li>
+            <li>4. Satya Mahendra</li>
+            <li>5. Kivanal Akhyar</li>
+        </ul>
+        <div style="text-align:center; margin-top:30px;">
+            <button onclick="location.href='#sejarah'">Jelajahi ➤</button>
+        </div>
+    </div>
+
+    <!-- HEADER & NAV -->
+    <header>
+        <h1>Budaya Lokal Kediri</h1>
+        <p>Melestarikan Warisan Leluhur</p>
+    </header>
+    <nav>
+        <a href="#sejarah">Sejarah</a>
+        <a href="#tarian">Tarian Tradisional</a>
+        <a href="#makanan">Makanan Khas</a>
+        <a href="#adat">Adat Istiadat</a>
+        <a href="#wisata">Wisata</a>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero"></div>
+
+    <!-- SEJARAH -->
+    <section id="sejarah">
+        <h2>Sejarah Kota Kediri</h2>
+        <div class="card">
+            <p>
+                Kota Kediri di Jawa Timur memiliki sejarah panjang sejak abad ke-11. Awalnya dikenal sebagai Dahanapura atau Daha, Kediri menjadi pusat pemerintahan Kerajaan Kediri (Panjalu) setelah Raja Airlangga membagi kekuasaan. Kerajaan ini berkembang pesat sebagai pusat politik, budaya, dan perdagangan hingga awal abad ke-13, sebelum kalah dalam <strong>Pertempuran Genter</strong> dan kekuasaan bergeser ke Singhasari.
+            </p>
+            <p>
+                Pada masa kolonial Belanda, Kediri menjadi kota administratif (<em>Gemeente Kediri</em>, 1906) dan memperoleh otonomi penuh pada 1928. Secara tradisional, hari jadi Kediri diperingati pada 27 Juli 879 Masehi, dengan ritual tahunan <strong>Manusuk Sima</strong> untuk menghormati sejarah kota.
+            </p>
+            <p>
+                Kini, Kediri memadukan warisan sejarah dengan kehidupan modern. Dikenal sebagai <strong>Kota Tahu</strong>, kota ini juga menjadi pusat perdagangan, pemerintahan, dan pendidikan. Berbagai situs bersejarah, candi, dan bangunan kolonial masih menjadi saksi sejarah, menjadikan Kediri unik dan kaya budaya, sekaligus hidup dalam dinamika urban modern.
+            </p>
+            <h2>Peta Lokasi Kediri</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.313907289451!2d112.0161843147757!3d-7.849286694309769!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7a1290a08ebfb%3A0x3027a76d4b7c2f0!2sKediri%2C%20Kediri%20Regency%2C%20East%20Java!5e0!3m2!1sen!2sid!4v1700000000000" width="600" height="400" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- TARIAN -->
+    <section id="tarian">
+        <h2>Tarian Tradisional</h2>
+        <!-- TARIK TAYUB -->
+        <div class="card">
+            <h3>Tari Tayub</h3>
+            <p><div class="text-content">
+                <p class="content-block">
+        <strong>1. Asal-usul dan Sejarah:</strong>
+                Tari Tayub merupakan tarian rakyat yang muncul di masyarakat Jawa Timur, khususnya di Kediri. Tarian ini berkembang sejak masa kerajaan, digunakan sebagai hiburan pada acara-acara adat, perayaan panen, atau upacara sosial seperti pernikahan. Tayub sendiri awalnya adalah media untuk bersosialisasi, mempererat hubungan antarwarga, dan mengekspresikan perasaan.
+            </p>
+            <p class="content-block"></p>
+        <strong>2.Makna dan Fisiologi:</strong>
+               Secara filosofis, tarian ini mencerminkan Kesopanan dan tata krama: Gerakan penari yang halus dan sopan menggambarkan perilaku yang santun. Interaksi sosial: Tayub sering dimainkan secara berpasangan, biasanya antara penari wanita dan penari pria (dikenal sebagai sinden atau penari pria pengiring), menunjukkan komunikasi dan harmoni antarwarga. Ungkapan rasa gembira: Tarian ini dipentaskan untuk merayakan kebahagiaan dan kesuksesan komunitas, misalnya panen raya atau pernikahan.
+            </p>
+            <p class="content-block"></p>
+        <strong>3. Ciri-ciri Tari Tayub Kediri</strong>
+                Gerakan: Lembut, gemulai, dan penuh ekspresi. Penari wanita biasanya menekankan gerakan tangan dan kaki yang halus, sementara penari pria berperan sebagai pengiring atau pendamping. Busana: Penari wanita mengenakan kebaya tradisional Jawa dengan kain batik panjang, selendang, dan hiasan kepala. Penari pria mengenakan beskap atau pakaian adat Jawa. Musik pengiring: Biasanya menggunakan gamelan, kendang, rebab, siter, dan terkadang seruling, yang mengatur ritme dan tempo tarian. Interaksi dengan penonton: Tari Tayub bisa melibatkan interaksi langsung dengan penonton, misalnya mengundang penonton menari bersama atau memberikan hadiah simbolis kepada penari.
+             </p>
+            <p class="content-block"></p>
+        <strong>4. Fungsi Tari Tayub</strong>
+                Hiburan rakyat: Tayub sering dipentaskan di desa-desa untuk menghibur masyarakat. Media sosial: Membantu mempererat hubungan antaranggota masyarakat melalui interaksi dalam tarian. Ritual adat: Kadang digunakan dalam acara adat tertentu, meski sekarang lebih sering sebagai hiburan.
+            </p>
+            <p class="content-block"></p>
+        <strong>5. Perkembangan</strong>
+                Seiring waktu, Tari Tayub Kediri berkembang menjadi lebih modern dengan variasi gerakan dan koreografi, namun tetap mempertahankan ciri khas gemulai dan interaktif. Tarian ini juga sering ditampilkan dalam festival budaya, lomba kesenian, dan pertunjukan seni tradisional Jawa Timur.
+            </p>
+        </div>
+            <img src="tari tayub.jpg.jpg" alt="Tari Tayub Kediri">
+        </div>
+        <!-- TARI JARANAN -->
+        <div class="card">
+            <h3>Tari Jaranan</h3>
+            <p><div class="text-content">
+                <p class="content-block"></p>
+        <strong>1. Asal-usul dan Sejarah:</strong>
+                Tari Jaranan berkembang di masyarakat Jawa sebagai bagian dari kesenian rakyat. Tarian ini biasanya dipentaskan dalam upacara adat, perayaan panen, atau sebagai bentuk persembahan dalam kegiatan religius dan budaya. Kata “Jaranan” berasal dari kata “jaran” yang berarti kuda, karena tarian ini menampilkan gerakan yang meniru kuda. Penari sering menggunakan properti berupa kuda dari anyaman bambu atau kain yang disebut kuda lumping. Tari Jaranan juga memiliki kaitan dengan ritual mistis atau kepercayaan lokal pada zaman dahulu, termasuk sebagai sarana spiritual untuk menangkal bahaya atau memohon keselamatan.
+            </p>
+            <p class="content-block"></p>
+        <strong>2. Makna dan Filosofi</strong>
+                Tari Jaranan bukan sekadar hiburan, tetapi juga sarat makna simbolik: Keberanian dan kegigihan: Gerakan penari yang energik meniru kuda menunjukkan semangat dan kekuatan. Harmoni dengan alam dan manusia: Tarian ini awalnya digunakan dalam ritual panen untuk memohon keselamatan dan kesejahteraan masyarakat. Nilai sosial: Pertunjukan Jaranan sering mengajak interaksi dengan penonton, mempererat ikatan komunitas.
+            </p>
+            <p class="content-block"></p>
+        <strong>3. Ciri-ciri Tari Jaranan:</strong> 
+                Gerakan: Lincah, energik, dan meniru gerakan kuda, termasuk lari, loncatan, dan gesit dalam bergerak. Busana: Penari mengenakan pakaian tradisional Jawa lengkap dengan hiasan kepala, kain batik, dan properti kuda lumping. Musik pengiring: Menggunakan gamelan, kendang, gong, serta alat musik tradisional lainnya, menciptakan irama cepat dan dinamis yang sesuai dengan gerakan kuda. Unsur mistis: Dalam beberapa pertunjukan, penari bisa memasuki kondisi trance atau kesurupan, yang dianggap sebagai bagian dari ritual spiritual.
+            </p>
+            <p class="content-block"></p>
+        <strong>4. Fungsi Tari Jaranan:</strong>
+                Hiburan rakyat: Tayangan Jaranan menjadi tontonan rakyat yang menggembirakan. Ritual adat: Digunakan dalam upacara panen, pernikahan, atau acara keagamaan untuk memohon keselamatan dan keberkahan. Media sosial: Mempererat hubungan antaranggota masyarakat melalui interaksi dalam pertunjukan. Pendidikan budaya: Menjadi sarana untuk melestarikan tradisi dan memperkenalkan nilai-nilai budaya Jawa kepada generasi muda.
+            </p>
+        </div>
+            <img src="jaranan.jpg.jpg" alt="Tari Jaranan">
+        </div>
+    </section>
+
+    <!-- MAKANAN KHAS -->
+    <section id="makanan">
+        <h2>Makanan Khas</h2>
+        <div class="card">
+            <h3>Tahu Takwa</h3>
+            <p><div class="text-content">
+                <p class="content-block">
+        <strong>1. Pengertian:</strong>
+                Tahu Takwa adalah makanan khas Kota Kediri, Jawa Timur, yang berbahan dasar tahu putih dan diolah dengan cara yang khas, menghasilkan cita rasa gurih, manis, dan renyah. Nama “Takwa” berasal dari nama pendirinya atau istilah Islami yang berarti “taat dan bertakwa”, menekankan kehalalan dan kebersihan dalam proses pembuatannya. Tahu Takwa Kediri dikenal sebagai oleh-oleh khas daerah Kediri, karena rasanya unik dibanding tahu goreng biasa dan sudah menjadi kuliner legendaris di kota tersebut.
+            </p>
+            <p class="content-block"></p>
+        <strong>2. Bahan Utama:</strong>
+                Bahan-bahan yang digunakan dalam Tahu Takwa Kediri biasanya meliputi: Tahu putih atau tahu pong: Bertekstur lembut di dalam. Daging sapi cincang atau ayam (opsional, tergantung versi). Bumbu rempah khas: Bawang putih, bawang merah, garam, merica, dan gula. Tepung atau bahan perekat: Digunakan untuk mengisi tahu agar bentuknya utuh saat digoreng.
+            </p>
+            <p class="content-block"></p>
+        <strong>3. Cara Pengolahan:</strong>
+                Proses pembuatan Tahu Takwa Kediri terdiri dari beberapa tahap: Pemotongan tahu: Tahu dibelah menjadi dua atau dibentuk seperti kantong untuk diisi. Pengisian: Campuran daging dan bumbu dimasukkan ke dalam tahu.Pengukusan atau perebusan: Tahu kadang dikukus untuk menstabilkan rasa dan tekstur. Penggorengan: Tahu digoreng hingga berwarna kuning keemasan, sehingga bagian luar renyah dan bagian dalam tetap lembut. 
+            </p>
+            <p class="content-block"></p>
+        <strong>4. Ciri Khas:</strong>
+                Rasa gurih-manis yang khas dari campuran rempah. Tekstur renyah di luar, lembut di dalam. Aroma rempah yang kuat, berbeda dengan tahu goreng biasa. Disajikan hangat, cocok sebagai camilan atau lauk pendamping nasi.
+            </p>
+            <p class="content-block"></p>
+        <strong>5. Nilai Budaya:</strong>
+                Tahu Takwa Kediri adalah ikon kuliner lokal Kediri. Sering dijadikan oleh-oleh khas Kediri bagi wisatawan. Makanan ini menunjukkan kreativitas masyarakat Kediri dalam mengolah tahu, menjadikannya lebih bernilai dan tahan lama.
+            </p>
+        </div>
+            <img src="tahu takwa.jpg.jpg" alt="Tahu Takwa">
+        </div>
+        <div class="card">
+            <h3>Nasi Pecel</h3>
+            <p>...</p>
+            <img src="nasi pecel.jpg.jpg" alt="Nasi Pecel">
+        </div>
+    </section>
+
+    <!-- ADAT ISTIADAT -->
+    <section id="adat">
+        <h2>Adat Istiadat</h2>
+        <div class="card">
+            <h3>Larung Sesaji Gunung Kelud</h3>
+         <div class="text-content">
+                <p class="content-block"></p>
+        <strong>1. Pengertian:</strong>
+               Larung sesaji adalah sebuah tradisi adat dan ritual keagamaan yang dilakukan dengan cara menaruh atau melarungkan sesaji (benda persembahan) ke alam, biasanya ke laut, sungai, dan dalam konteks Gunung Kelud, ke kawah atau area sekitar gunung. Tujuan utama dari larung sesaji ini adalah memohon keselamatan, kesejahteraan, dan perlindungan dari bencana, khususnya bencana letusan gunung. Di Gunung Kelud, larung sesaji memiliki makna spiritual yang sangat dalam bagi masyarakat sekitar. Gunung Kelud sendiri adalah salah satu gunung berapi aktif di Jawa Timur, dan masyarakat setempat memiliki tradisi untuk melakukan ritual sebelum musim tanam atau untuk menghadapi kemungkinan letusan.
+            </p>
+            <p class="content-block"></p>
+        <strong>2.Tujuan Larung Sesaji:</strong>
+                Memohon keselamatan dan perlindungan dari kekuatan alam, terutama gunung berapi.
+                Menghormati roh leluhur atau penguasa Gunung Kelud, sebagai bentuk kepercayaan tradisional.
+                Menjaga harmoni antara manusia dan alam, agar aktivitas manusia tidak mengganggu keseimbangan alam sekitar gunung.
+                Sebagai ungkapan syukur jika sebelumnya gunung tidak menimbulkan bencana.
+            </p>
+            <p class="content-block"></p>
+        <strong>3. Bentuk dan Isi Sesaji:</strong>
+                Bunga-bungaan               
+                Buah-buahan
+                Makanan tradisional seperti jenang, nasi kuning, atau kue tradisional
+                Minuman atau air sesuatu
+            </p> 
+            <p class="content-block"></p>
+        <strong>4. Pelaksanaan:</strong>
+                pelaksanaan larung sesaji di gunung kelud biasanya dilakukan:
+                Sebelum musim tanam (untuk meminta kesuburan tanah)
+                sebelum musim hujan atau pada tanggal tertentu menurut kalender Jawa
+                Setelah atau menjelang letusan gunung sebagai bentuk permohonan agar tidak menimbulkan bencana besar
+            </p>
+            <p class="content-block"></p>
+        <strong>5. Makna Filosofis:</strong>
+                Menunjukkan kepercayaan masyarakat terhadap alam dan kekuatan gaib.
+                Mencerminkan harmoni antara manusia dan lingkungan, di mana manusia menghormati kekuatan alam.
+                Menjadi wujud budaya lokal Kediri yang masih lestari, meskipun modernisasi semakin meningkat.
+            </p>
+        </div></p>
+            <img src="larung sesaji.jpg.jpg" alt="Larung Sesaji">
+        </div>
+        <div class="card">
+            <h3>Nyadran</h3>
+            <p><div class="text-content">
+                <p class="content-block"></p>
+        <strong>1.Pengertian:</strong>
+                Nyandran adalah sebuah tradisi adat masyarakat Jawa, khususnya yang masih dijalankan di daerah Kediri dan sekitarnya, yang biasanya terkait dengan peringatan hari besar keagamaan atau ritual adat. Secara etimologi, kata “nyandran” berasal dari bahasa Jawa “sandran” yang berarti meletakkan atau menaruh sesuatu dengan penuh hormat. Tradisi ini biasanya dilakukan dalam bentuk persembahan makanan atau barang tertentu, yang diletakkan di tempat-tempat keramat atau diberikan kepada pihak yang dianggap pantas menerima, misalnya orang tua, sesepuh desa, atau leluhur.
+            </p>
+            <p class="content-block"></p>
+        <strong>2.Tujuan Tradisi Nyandran:</strong>
+                Sebagai wujud penghormatan dan bakti kepada leluhur atau sesepuh masyarakat.
+                Memohon berkah dan keselamatan, baik secara spiritual maupun sosial.
+                Menjaga tradisi dan kearifan lokal, agar nilai-nilai budaya tetap terjaga.
+                Mempererat tali silaturahmi antar anggota masyarakat.
+            </p>
+            <p class="content-block"></p>
+        <strong>3.Bentuk dan Pelaksanaan:</strong>
+                Pelaksanaan Nyandran biasanya meliputi beberapa kegiatan, seperti: 
+                Menyiapkan sesaji atau persembahan, yang bisa berupa makanan khas, buah-buahan, atau minuman tradisional. 
+                Meletakkan sesaji di tempat tertentu, misalnya di rumah leluhur, makam, atau tempat yang dianggap keramat.
+                Kadang disertai dengan doa, selamatan, atau pembacaan mantra/tradisi keagamaan lokal.
+                Setelah ritual selesai, sesaji bisa dibagikan kepada masyarakat sebagai bentuk syukur bersama.</p>
+            </p>
+            <p class="content-block"></p>
+        <strong>4.Makna Filosofis:</strong>
+                Hormat kepada leluhur: Masyarakat menunjukkan rasa hormat dan terima kasih kepada generasi sebelumnya.
+                Keseimbangan sosial dan spiritual: Mengajarkan hubungan harmonis antara manusia, lingkungan, dan kekuatan spiritual.
+                Pelestarian budaya lokal: Menjadi cara agar tradisi tetap hidup di tengah modernisasi.
+            </p>
+        </div>   
+            <img src="nyadran.jpg.jpg" alt="Nyadran">
+        </div>
+    </section>
+
+    <!-- WISATA -->
+    <section id="wisata">
+        <h2>Wisata</h2>
+        <div class="card-flex">
+            <img src="gunung kelud.jpg.jpg" alt="Gunung Kelud">
+            <div>
+                <h3>Gunung Kelud</h3>
+                <p> Candi Tegowangi adalah situs bersejarah yang memiliki nilai arkeologi tinggi. 
+                Cocok untuk wisata edukasi dan fotografi bangunan kuno. Lingkungannya asri dan nyaman untuk dikunjungi.</p>
+                <div class="google-rating"><span style="color:#FFD700;">★★★★★</span>4.9 (38.100 ulasan)</div>
+                <iframe src="https://www.google.com/maps/embed?..."></iframe>
+            </div>
+        </div>
+        <div class="card-flex">
+            <img src="air trjn dholo.jpg" alt="Air Terjun Dholo">
+            <div>
+                <h3>Air Terjun Dholo</h3>
+                <p>Air Terjun Dholo menawarkan pemandangan alam yang menakjubkan dengan air yang jernih dan sejuk. 
+                Cocok untuk piknik keluarga dan foto Instagram. Akses menuju lokasi cukup mudah.</p>
+                <div class="google-rating"><span style="color:#FFD700;">★★★★☆</span>4.8 (25.800 ulasan)</div>
+                <iframe src="https://www.google.com/maps/embed?..."></iframe>
+            </div>
+        </div>
+        <div class="card-flex">
+            <img src="candi tegowangi.jpg.png" alt="Candi Tegowangi">
+            <div>
+                <h3>Candi Tegowangi</h3>
+                <p>Candi Tegowangi di Kediri, Jawa Timur, adalah candi bersejarah dari era Kerajaan Kediri. Wisata ke sini menawarkan suasana tenang, edukatif, dan cocok untuk belajar sejarah serta berfoto dengan nuansa klasik Jawa. Meski kecil, candi ini tetap menarik untuk wisata budaya dan sejarah.</p>
+                <div class="google-rating"><span style="color:#FFD700;">★★★★☆</span>4.7 (10.200 ulasan)</div>
+                <iframe src="https://www.google.com/maps/embed?..."></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>&copy; 2025 Budaya Lokal Kediri</footer>
+
+    <!-- BACKGROUND KELOMPOK -->
+<div class="bg-kelompok">
+    <div class="overlay">
+        <h2>Kelompok Kami</h2>
+        <p>Terima kasih telah mengunjungi web budaya Kediri kami.</p>
+    </div>
+</div>
+
+<style>
+/* Background Kelompok */
+.bg-kelompok {
+    margin-top: 30px;
+    height: 400px;
+    /* Pastikan path gambar sesuai dengan folder di GitHub, misal: images/foto_kelompok.jpg */
+    background: url("foto\ kelompok.jpg.jpg") center/cover no-repeat;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.bg-kelompok .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45); /* semi transparan */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+
+.bg-kelompok h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.bg-kelompok p {
+    font-size: 16px;
+}
+</style>
